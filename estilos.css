@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  background: white;
+  color: black;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 11px;
+}
+
+main {
+  width: 860px;
+  margin-left: 40px;
+  padding-top: 90px;
+}
+
+.ejemplo {
+  color: #245185;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  margin-bottom: 65px;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+p {
+  margin: 8px 0;
+}
+
+figure {
+  margin: 14px 0 0 22px;
+}
+
+.foto-principal {
+  width: 450px;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  border: 1px solid #dddddd;
+}
+
+figcaption {
+  margin-top: 6px;
+}
+
+.camara {
+  margin-left: 0;
+}
+
+.camara img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: block;
+  object-fit: cover;
+}
+
+ul {
+  margin-top: 10px;
+  padding-left: 16px;
+  width: 760px;
+}
+
+footer {
+  margin-left: 40px;
+  margin-top: 20px;
+  padding-bottom: 80px;
+  font-size: 11px;
+}
+
+a {
+  color: #234ea0;
+}
